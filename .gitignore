@@ -1,0 +1,72 @@
+# Локальные инструкции и контекст проекта
+/AGENTS.md
+/PROJECT.md
+/.kilo/agent-manager.json
+
+# Секреты и локальные настройки окружения
+.env
+.env.*
+!.env.example
+.envrc
+credentials.json
+service-account*.json
+secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Python: байт-код, сборка и пакеты
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+pip-wheel-metadata/
+htmlcov/
+
+# Результаты проверок и кеши инструментов
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+.cache/
+.tox/
+.nox/
+.hypothesis/
+.benchmarks/
+.ipynb_checkpoints/
+nosetests.xml
+junit.xml
+pip-log.txt
+
+# Журналы и временные файлы
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# Настройки редакторов и операционных систем
+.idea/
+.vscode/
+.ropeproject/
+.DS_Store
+Thumbs.db
+Desktop.ini
